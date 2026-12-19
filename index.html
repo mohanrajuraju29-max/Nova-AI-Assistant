@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ta">
+<head>
+    <meta charset="UTF-8">
+    <title>Nova AI Assistant</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="search-container">
+        <!-- Voice Button (SVG) -->
+        <button id="voice-btn">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <rect x="4" y="8" width="3" height="8" rx="1"/>
+                <rect x="9" y="4" width="3" height="16" rx="1"/>
+                <rect x="14" y="6" width="3" height="12" rx="1"/>
+                <rect x="19" y="8" width="3" height="8" rx="1"/>
+            </svg>
+        </button>
+
+        <!-- Search Input -->
+        <input type="text" placeholder="கேளுங்கள்...">
+
+        <!-- Menu Button for dropdown -->
+        <button id="menu-btn">⋮</button>
+
+<div id="dropdown-menu" class="dropdown-hidden">
+    <button id="video-btn">▶ Video Open</button>
+    <div class="upload-container">
+        <input type="file" id="file-upload" multiple>
+        <label for="file-upload">📁 Upload</label>
+    </div>
+</div>
+
+</body>
+</html>
